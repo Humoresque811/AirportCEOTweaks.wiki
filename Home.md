@@ -14,6 +14,18 @@ AirportCEO Tweaks is maintained by:
 
 AirportCEO Tweaks is a code based mod for AirportCEO offering a large amount of features relating to aircraft, services, and overall game realism. Due to historical reasons, there are two currently available versions of the mod that you can use. All versions rely on the [AirportCEO Mod Loader](https://github.com/Humoresque811/AirportCEO-Mod-Loader) to function, as do all maintained code based mods at this time.  
 
+There are two versions of AirportCEO Tweaks: **AirportCEO Tweaks Stable** and **"Old Tweaks"**. Below is an overview of the differences between the two versions:
+
+<div align="center">  
+
+| Information  | AirportCEO Tweaks Stable | Old Tweaks        |
+|--------------|--------------------------|-------------------|
+| Currently Maintained? |Yes              | No                |
+| Format?      |Submods                   | One big mod       |
+| Stability?   | High                     | Low (more bugs)   |   
+| Features?    | Only some available      | More features available |   
+</div>  
+
 ## Installation
 
 To install Tweaks Stable, you need to have installed the Mod Loader. See the link above for more information on how to do so. Then, if you are using Steam, you can simply subscribe to the Tweaks mods to install them; if you don't use Steam, then you can download the DLLs from the releases section on this GitHub project and place them into your plugins folder (see the Mod Loader page for details) to use them.
