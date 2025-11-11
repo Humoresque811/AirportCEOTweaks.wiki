@@ -26,6 +26,15 @@ There are two versions of AirportCEO Tweaks: **AirportCEO Tweaks Stable** and **
 | Features?    | Only some available      | More features available |   
 </div>  
 
+### Features
+#### AirportCEO Tweaks Stable
+* _**Tweaks Core**_: Tweaks Core is required for tweaks to function, and provides interoperability features. In addition to this, it has a JSON validation feature useful for airline modders (this might be moved to a different mod in the future)
+* _**Tweaks Aircraft**_: Tweaks Aircraft allows for additional types of aircraft to be loaded into the game, increasing realism. It enables ACEO to load custom aircraft types found in the ACEO Tweaks aircraft pack or in individual aircraft mods (see Steam for these). It includes some changes and improvments to the vanilla aircraft fleet that will be required for future mods.
+* _**Tweaks Flight Limit Tweak**_: Flight Limit Tweak changes the way that the flight limit is set to allow it to be pushed much higher with the placement of additional radar and ATC towers. 
+
+#### Old Tweaks
+
+
 ## Installation
 
 To install Tweaks Stable, you need to have installed the Mod Loader. See the link above for more information on how to do so. Then, if you are using Steam, you can simply subscribe to the Tweaks mods to install them; if you don't use Steam, then you can download the DLLs from the releases section on this GitHub project and place them into your plugins folder (see the Mod Loader page for details) to use them.
