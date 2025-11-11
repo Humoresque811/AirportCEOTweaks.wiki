@@ -4,7 +4,7 @@
 <img width="200" height="200" alt="Flight Limit Tweak Logo" src="https://github.com/user-attachments/assets/dd0ca2a8-68fe-4ee4-9bd0-8c885816fcb7" />
 </div>
 
-# AirportCEO Tweaks Stable
+# AirportCEO Tweaks
 
 AirportCEO Tweaks is maintained by:  
 **Active**: Humoresque, iSamity, Dawed  
