@@ -16,7 +16,7 @@ AirportCEO Tweaks is maintained by:
 The current major version is **V4**. Each major version increase means that core and a submod have been updated in a manner that breaks backwards and cross compatibility. Current version requirements are as follows:
 
 * _**Tweaks Nationality**_: Requires Tweaks Core V4 or higher
-* _**All Other Submods**_: Require Tweaks 3.1.0 or higher, V4 preferred   
+* _**All Other Submods**_: Require Tweaks Core 3.1.0 or higher, V4 preferred   
 
 ## Overview
 
