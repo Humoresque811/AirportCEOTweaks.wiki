@@ -22,7 +22,7 @@ The current major version is **V4**. Each major version increase means that core
 
 AirportCEO Tweaks is a code based mod for AirportCEO offering a large amount of features relating to aircraft, services, and overall game realism. Due to historical reasons, there are two currently available versions of the mod that you can use. All versions rely on the [AirportCEO Mod Loader](https://github.com/Humoresque811/AirportCEO-Mod-Loader) to function, as do all maintained code based mods at this time.  
 
-There are two versions of AirportCEO Tweaks: **AirportCEO Tweaks Stable** and **"Old Tweaks"**. Below is an overview of the differences between the two versions:
+There are two versions of AirportCEO Tweaks: **AirportCEO Tweaks Stable** and **"Old Tweaks"**. Both may NOT be used at the same time. Below is an overview of the differences between the two versions:
 
 <div align="center">  
 
@@ -38,6 +38,7 @@ There are two versions of AirportCEO Tweaks: **AirportCEO Tweaks Stable** and **
 #### AirportCEO Tweaks Stable
 * _**Tweaks Core**_: Tweaks Core is required for tweaks to function, and provides interoperability features. In addition to this, it has a JSON validation feature useful for airline modders (this might be moved to a different mod in the future)
 * _**Tweaks Aircraft**_: Tweaks Aircraft allows for additional types of aircraft to be loaded into the game, increasing realism. It enables ACEO to load custom aircraft types found in the ACEO Tweaks aircraft pack or in individual aircraft mods (see Steam for these). It includes some changes and improvments to the vanilla aircraft fleet that will be required for future mods.
+* _**Tweaks Nationality**_: Tweaks Nationality changes flight generation to be significantly more realistic while using airline mods, with flight offers respecting the airline's home countries, aircraft's flight ranges, and destination airport's size. This is the newest submod published. Requires Core V4 or higher.
 * _**Tweaks Flight Limit Tweak**_: Flight Limit Tweak changes the way that the flight limit is set to allow it to be pushed much higher with the placement of additional radar and ATC towers. 
 
 #### Old Tweaks
