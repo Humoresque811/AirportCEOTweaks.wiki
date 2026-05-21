@@ -5,11 +5,18 @@
 <img width="200" height="200" alt="Nationality Logo" src="https://github.com/user-attachments/assets/810417ec-d9b9-4bfd-bf84-a0aad32f1ece" />
 </div>
 
-# AirportCEO Tweaks
+# AirportCEO Tweaks 
 
 AirportCEO Tweaks is maintained by:  
 **Active**: Humoresque, iSamity, Dawed  
 **Currently Inactive**: Zekew  
+
+## Versioning
+
+The current major version is **V4**. Each major version increase means that core and a submod have been updated in a manner that breaks backwards and cross compatibility. Current version requirements are as follows:
+
+* _**Tweaks Nationality**_: Requires Tweaks Core V4 or higher
+* _**All Other Submods**_: Require Tweaks 3.1.0 or higher, V4 preferred   
 
 ## Overview
 
