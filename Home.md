@@ -2,6 +2,7 @@
 <img width="200" height="200" alt="Core Logo" src="https://github.com/user-attachments/assets/aa492d8b-c37a-4dd6-9749-92b1c0ebed32" />
 <img width="200" height="200" alt="Aircraft Logo" src="https://github.com/user-attachments/assets/887953a5-02fa-46a5-915f-475ea7923902" />
 <img width="200" height="200" alt="Flight Limit Tweak Logo" src="https://github.com/user-attachments/assets/dd0ca2a8-68fe-4ee4-9bd0-8c885816fcb7" />
+<img width="200" height="200" alt="Nationality Logo" src="https://github.com/user-attachments/assets/810417ec-d9b9-4bfd-bf84-a0aad32f1ece" />
 </div>
 
 # AirportCEO Tweaks
