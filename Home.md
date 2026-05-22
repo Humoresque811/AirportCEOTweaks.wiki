@@ -42,7 +42,7 @@ There are two versions of AirportCEO Tweaks: **AirportCEO Tweaks Stable** and **
 * _**Tweaks Flight Limit Tweak**_: Flight Limit Tweak changes the way that the flight limit is set to allow it to be pushed much higher with the placement of additional radar and ATC towers. 
 
 #### Old Tweaks
-
+Please check the old [ACEO Forum post](https://forum.apoglabs.com/t/mod-airportceotweaks-2-4-0-mod-loader-support/20253) for more information on Old Tweaks.
 
 ## Installation
 
