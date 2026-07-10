@@ -8,8 +8,8 @@
 # AirportCEO Tweaks 
 
 AirportCEO Tweaks is maintained by:  
-**Active**: Humoresque, iSamity, Dawed  
-**Currently Inactive**: Zekew  
+**Active**: Humoresque, Dawed  
+**Currently Inactive**: Zekew, iSamity
 
 ## Versioning
 
